@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite the article and include the repository commit used for the companion analysis."
+title: "Semantic memory coherence reference implementation"
+type: software
+authors:
+  - family-names: Nagoriya
+    given-names: Harsh Sanjaykumar
+repository-code: "https://github.com/harshnagoriya/semantic-memory-coherence"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Nagoriya
+      given-names: Harsh Sanjaykumar
+  title: "Semantic Coherence in Agent Memory: A Distributed-Systems Perspective on Consolidation, Forgetting, and Tiered State"
+  journal: "International Journal of Distributed and Cloud Computing"
+  volume: 14
+  issue: 1
+  year: 2026
+  start: 1
+  end: 21
+  doi: "10.21863/ijdcc/2026.14.1.001"
