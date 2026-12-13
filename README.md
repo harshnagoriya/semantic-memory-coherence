@@ -2,6 +2,8 @@
 
 [![Verify research artifacts](https://github.com/harshnagoriya/semantic-memory-coherence/actions/workflows/verify.yml/badge.svg)](https://github.com/harshnagoriya/semantic-memory-coherence/actions/workflows/verify.yml)
 
+[**Read the PDF**](https://github.com/harshnagoriya/harshnagoriya.github.io/blob/73322edcddd217408ed204db5e137e48378f95ed/assets/papers/semantic-coherence-2026.pdf) · [Journal record](https://publishingindia.com/archive/ijdcc/semantic-coherence-in-agent-memory-a-distributed-systems-perspective-on-consolidation-forgetting-and-tiered-state) · [DOI](https://doi.org/10.21863/ijdcc/2026.14.1.001) · [BibTeX](paper/citation.bib) · [Paper and code](paper/README.md)
+
 A person moves from Seattle to Portland. The city in their profile must change, a cached suggestion for Seattle is now stale, and a note that they live in the Pacific Northwest still holds. Which records can an agent safely serve?
 
 This repository implements the example on page 16 of [Semantic Coherence in Agent Memory](https://doi.org/10.21863/ijdcc/2026.14.1.001), Harsh Sanjaykumar Nagoriya, *International Journal of Distributed and Cloud Computing* 14(1), 1–21 (2026). The paper proposes a contract and illustrates its metrics. This software and the graph experiments were developed after publication. The original literature review workbook is outside this package.
